@@ -1,5 +1,7 @@
 # Backend Learning
 
+[Português](README.pt-BR.md)
+
 A personal repository to document my backend development journey, focusing on Python and FastAPI.
 
 ## How to run
